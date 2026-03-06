@@ -1,0 +1,176 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#0f172a;
+color:white;
+}
+
+.navbar ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.cta-btn{
+padding:15px 35px;
+background:#dd610f;
+color:white;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+
+/* FEATURES */
+
+.features{
+padding:80px 10%;
+background:white;
+text-align:center;
+}
+
+.feature-grid{
+margin-top:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+}
+
+.feature-card{
+background:#f1f5f9;
+padding:30px;
+border-radius:10px;
+}
+
+
+/* WEATHER TOOL */
+
+.weather-section{
+padding:80px 10%;
+background:#f8fafc;
+text-align:center;
+}
+
+input{
+padding:12px;
+width:250px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px;
+background:#0072ff;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.weather-card{
+margin-top:30px;
+display:none;
+background:white;
+padding:20px;
+border-radius:10px;
+width:260px;
+margin-left:auto;
+margin-right:auto;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+/* TIPS */
+
+.tips{
+padding:80px 10%;
+background:linear-gradient(135deg,#667eea,#764ba2);
+color:white;
+text-align:center;
+}
+
+.tips-grid{
+margin-top:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.tip-card{
+background:rgba(255,255,255,0.2);
+padding:25px;
+border-radius:10px;
+}
+
+
+/* CTA */
+
+.cta{
+padding:80px 10%;
+background:linear-gradient(135deg,#ff9966,#ff5e62);
+color:rgb(0, 0, 0);
+text-align:center;
+margin-top:60px;
+}
+
+.cta h2{
+margin-bottom:20px;
+font-size:32px;
+}
+
+.cta .cta-btn{
+background:rgb(12, 12, 12);
+color:#dfcfd0;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:30px;
+}

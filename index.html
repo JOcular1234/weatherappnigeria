@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkyCast Weather</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<h2 class="logo">SkyCast</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#weather">Weather</a></li>
+<li><a href="#footer">Contact</a></li>
+</ul>
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Know The Weather Before You Step Outside</h1>
+
+<p>
+Get instant weather updates from anywhere in the world.
+</p>
+
+<a href="#weather" class="cta-btn">Check Weather Now</a>
+
+</div>
+
+</section>
+
+
+<!-- FEATURES -->
+<section class="features" id="features">
+
+<h2>Why Use SkyCast?</h2>
+
+<div class="feature-grid">
+
+<div class="feature-card">
+<h3>🌎 Global Weather</h3>
+<p>Search any city and get real time weather instantly.</p>
+</div>
+
+<div class="feature-card">
+<h3>⚡ Fast Results</h3>
+<p>Powered by modern weather API for accurate data.</p>
+</div>
+
+<div class="feature-card">
+<h3>📱 Mobile Friendly</h3>
+<p>Designed to work perfectly on phones and tablets.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- WEATHER TOOL -->
+<section class="weather-section" id="weather">
+
+<h2>Search Your City</h2>
+
+<div class="search-box">
+
+<input type="text" id="cityInput" placeholder="Enter city name">
+
+<button id="searchBtn">Search Weather</button>
+
+</div>
+
+<div class="weather-card" id="weatherCard">
+
+<h3 id="city"></h3>
+
+<img id="icon">
+
+<p id="temp"></p>
+<p id="desc"></p>
+<p id="humidity"></p>
+<p id="wind"></p>
+
+</div>
+
+<p id="error"></p>
+
+</section>
+
+
+<!-- WEATHER TIPS -->
+<section class="tips">
+
+<h2>Weather Tips</h2>
+
+<div class="tips-grid">
+
+<div class="tip-card">
+☀️ Stay hydrated in hot weather.
+</div>
+
+<div class="tip-card">
+🌧 Carry an umbrella during rainy days.
+</div>
+
+<div class="tip-card">
+❄️ Wear warm clothing in cold temperatures.
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+<h2>Ready to Check Your Weather?</h2>
+
+<a href="#weather" class="cta-btn">Search Your City</a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer id="footer">
+
+<p>SkyCast Weather © 2026</p>
+
+<p>Powered by OpenWeather API</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
